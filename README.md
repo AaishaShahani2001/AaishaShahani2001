@@ -9,21 +9,21 @@
 
 
 ## 📌 About Me
-- 🌱 Learning Angular & Microservices (Spring Boot)
-- 💻 Building Full-Stack & AI-powered apps
-- 🤝 Open to collaborations
-- ⚡ Focused on a real-world impact system
+- Software Engineer focused on building scalable and user-centric applications.
+- Currently expanding expertise in Angular and microservices architecture with Spring Boot.
+- Hands-on experience delivering full-stack and AI-powered solutions from concept to deployment.
+- Open to meaningful collaboration on impactful products and engineering challenges.
 
 
 ## 🧠 My Focus Areas
-- Web Application Development
-- Backend System Design & APIs
-- Database Design & Optimization
-- AI-powered Applications
-- Full-Stack Project Development
+- End-to-end web application development with modern frontend and backend stacks.
+- Backend architecture, RESTful API design, and service-level scalability.
+- Database modeling, query optimization, and performance-focused engineering.
+- AI-powered product features integrated into practical, real-world workflows.
+- Full-stack project ownership with emphasis on maintainability and code quality.
 
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Performance
 <p align="center">
   <a href="https://github.com/AaishaShahani2001">
     <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=AaishaShahani2001&cache_seconds=7200&layout=compact&theme=tokyonight&border_radius=10" alt="AaishaShahani2001's GitHub Stats" />
@@ -38,7 +38,7 @@
 </p>
 
 
-## 🛠️ Languages & Tools
+## 🛠️ Technical Skills
 
 <h3 align="center">Programming Languages</h3>
 <p align="center">
@@ -51,7 +51,7 @@
 
 </p>
 
-<h3 align="center">Frontend</h3>
+<h3 align="center">Frontend Technologies</h3>
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -62,7 +62,7 @@
 
 </p>
 
-<h3 align="center">Backend</h3>
+<h3 align="center">Backend Technologies</h3>
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -72,7 +72,7 @@
 
 </p>
 
-<h3 align="center">Database</h3>
+<h3 align="center">Databases</h3>
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -81,7 +81,7 @@
 
 </p>
 
-<h3 align="center">Tools</h3>
+<h3 align="center">Developer Tools</h3>
 <p align="center">
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
